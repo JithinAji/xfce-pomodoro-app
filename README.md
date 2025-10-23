@@ -1,5 +1,8 @@
 # XFCE Pomodoro 🍅
 
+[![Download](https://img.shields.io/github/v/release/JithinAji/xfce-pomodoro-app?label=Download%20.deb&logo=debian&color=red)](https://github.com/JithinAji/xfce-pomodoro-app/releases/latest)
+
+
 A minimalist **Pomodoro timer** for the **XFCE desktop menubar**, built in **Python 3 + GTK3 + AppIndicator**.  
 It’s fast, lightweight, and designed to help you focus — not stare at yet another productivity app.
 
@@ -28,7 +31,7 @@ sudo apt install python3 python3-gi gir1.2-gtk-3.0 gir1.2-appindicator3-0.1 gir1
 ## Installation
 
 ```
-sudo apt install ./xfce-pomodoro_1.0-1_all.deb
+wget -qO xfce-pomodoro.deb https://github.com/JithinAji/xfce-pomodoro-app/releases/download/v1.0.0/xfce-pomodoro_1.0-1_all.deb && sudo apt install ./xfce-pomodoro.deb
 ```
 
 ## Uninstall
