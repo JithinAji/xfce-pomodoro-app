@@ -37,6 +37,22 @@ sudo apt install ./xfce-pomodoro_1.0-1_all.deb
 sudo apt remove xfce-pomodoro
 ```
 
+## Run from source
+
+```
+git clone https://github.com/<yourusername>/xfce-pomodoro.git
+cd xfce-pomodoro
+chmod +x xfce_pomodoro.py
+./xfce_pomodoro.py
+```
+
+## Building the .deb Package
+
+```
+sudo apt install build-essential debhelper dh-python python3-gi
+dpkg-buildpackage -us -uc
+sudo apt install ./../xfce-pomodoro_1.0-1_all.deb
+```
 
 MIT License
 
