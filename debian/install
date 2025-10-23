@@ -1,0 +1,4 @@
+xfce_pomodoro.py usr/bin/
+data/io.github.aji.xfcepomodoro.desktop usr/share/applications/
+data/io.github.aji.xfcepomodoro.png usr/share/icons/hicolor/64x64/apps/
+

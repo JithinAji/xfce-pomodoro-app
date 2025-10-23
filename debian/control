@@ -1,0 +1,15 @@
+Source: xfce-pomodoro
+Section: utils
+Priority: optional
+Maintainer: Aji <jithin_aji@outlook.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/aji/xfce-pomodoro
+Rules-Requires-Root: no
+
+Package: xfce-pomodoro
+Architecture: all
+Depends: ${misc:Depends}, python3, python3-gi, gir1.2-gtk-3.0, gir1.2-appindicator3-0.1, gir1.2-notify-0.7
+Description: Tiny Pomodoro timer for XFCE menubar
+ A lightweight Pomodoro timer built in Python with GTK3 and AppIndicator support.
+ Shows progress and notifications right in the XFCE panel.

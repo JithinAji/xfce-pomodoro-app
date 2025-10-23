@@ -1,0 +1,35 @@
+{
+  "id" : "io.github.aji.xfcepomodoro",
+  "runtime" : "org.gnome.Platform",
+  "runtime-version" : "46",
+  "runtime-commit" : "1adbb849eea4915c4ca9b5a7718d26a881d7f67f469a11822b52605933bcbe70",
+  "sdk" : "org.gnome.Sdk",
+  "sdk-commit" : "aa0461bd06103dd53177ff48cf1b0ece18e094cbc8d67c424545577e7d359cba",
+  "command" : "xfce_pomodoro.py",
+  "modules" : [
+    {
+      "name" : "xfce-pomodoro",
+      "buildsystem" : "simple",
+      "sources" : [
+        {
+          "path" : ".",
+          "type" : "dir"
+        }
+      ],
+      "build-commands" : [
+        "install -D xfce_pomodoro.py /app/bin/xfce_pomodoro.py",
+        "install -D data/io.github.aji.xfcepomodoro.desktop /app/share/applications/io.github.aji.xfcepomodoro.desktop",
+        "install -D data/io.github.aji.xfcepomodoro.png /app/share/icons/hicolor/64x64/apps/io.github.aji.xfcepomodoro.png"
+      ]
+    }
+  ],
+  "finish-args" : [
+    "--socket=session-bus",
+    "--socket=system-bus",
+    "--talk-name=org.freedesktop.Notifications",
+    "--filesystem=home",
+    "--share=network",
+    "--share=ipc"
+  ],
+  "source-date-epoch" : 1761206501
+}

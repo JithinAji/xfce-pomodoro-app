@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=XFCE Pomodoro
+Exec=xfce_pomodoro.py
+Icon=io.github.aji.xfcepomodoro
+Type=Application
+Categories=Utility;GTK;X-Productivity;
+Comment=Simple Pomodoro timer for XFCE menubar
+

@@ -1,0 +1,13 @@
+[Application]
+name=io.github.aji.xfcepomodoro
+runtime=org.gnome.Platform/x86_64/46
+sdk=org.gnome.Sdk/x86_64/46
+command=xfce_pomodoro.py
+
+[Context]
+shared=network;ipc;
+sockets=session-bus;system-bus;
+filesystems=home;
+
+[Session Bus Policy]
+org.freedesktop.Notifications=talk
